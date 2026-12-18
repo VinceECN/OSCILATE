@@ -1,5 +1,6 @@
 venv_mms/
 dev_tests/
+dev/
 logo/
 .vscode/
 .env
