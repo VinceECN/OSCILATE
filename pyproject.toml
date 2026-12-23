@@ -35,3 +35,11 @@ requires-python = ">=3.8"
 Homepage = "https://github.com/VinceECN/OSCILATE"
 Repository = "https://github.com/VinceECN/OSCILATE"
 Documentation = "https://vinceecn.github.io/OSCILATE/"
+
+[tool.pytest.ini_options]
+# Tests of the source tree: python -m pytest (from the root of the repository). The tests are grouped by
+# subpackage (tests/MMS/, ...); the importlib mode allows test files with the same name in two folders
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--import-mode=importlib"
+markers = ["slow: slow test (several minutes), run with --runslow"]

@@ -1,0 +1,414 @@
+{
+ "ss.sol.fa": [
+  {
+   "srepr": "Add(Mul(Integer(-1), Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Symbol('a_0', positive=True)), Mul(Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), sin(Symbol('\\\\beta_0', real=True))))",
+   "str": "-\\epsilon**3*\\tilde{c}*a_0/2 + \\epsilon**3*\\tilde{F}*sin(\\beta_0)/(2*\\omega_0)"
+  }
+ ],
+ "ss.sol.fbeta": [
+  {
+   "srepr": "Add(Mul(Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), cos(Symbol('\\\\beta_0', real=True))), Mul(Integer(-1), Rational(123, 8192), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(7))), Mul(Rational(15, 256), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(5))), Mul(Symbol('\\\\epsilon', real=True, positive=True), Symbol('\\\\sigma', real=True), Symbol('a_0', positive=True)), Mul(Integer(-1), Rational(3, 8), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(3))))",
+   "str": "\\epsilon**3*\\tilde{F}*cos(\\beta_0)/(2*\\omega_0) - 123*\\epsilon**3*\\tilde{\\gamma}**3*a_0**7/(8192*\\omega_0**5) + 15*\\epsilon**2*\\tilde{\\gamma}**2*a_0**5/(256*\\omega_0**3) + \\epsilon*\\sigma*a_0 - 3*\\epsilon*\\tilde{\\gamma}*a_0**3/(8*\\omega_0)"
+  }
+ ],
+ "ss.sol.x": [
+  {
+   "srepr": "Add(Mul(Symbol('a_0', positive=True), sin(Symbol('\\\\beta_0', real=True)), sin(Mul(Symbol('\\\\omega', real=True), Symbol('t')))), Mul(Symbol('a_0', positive=True), cos(Symbol('\\\\beta_0', real=True)), cos(Mul(Symbol('\\\\omega', real=True), Symbol('t')))))",
+   "str": "a_0*sin(\\beta_0)*sin(\\omega*t) + a_0*cos(\\beta_0)*cos(\\omega*t)"
+  }
+ ],
+ "ss.sol_forced.fa": {
+  "srepr": "Add(Mul(Integer(-1), Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Symbol('a_0', positive=True)), Mul(Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), sin(Symbol('\\\\beta_0', real=True))))",
+  "str": "-\\epsilon**3*\\tilde{c}*a_0/2 + \\epsilon**3*\\tilde{F}*sin(\\beta_0)/(2*\\omega_0)"
+ },
+ "ss.sol_forced.fbeta": {
+  "srepr": "Add(Mul(Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), cos(Symbol('\\\\beta_0', real=True))), Mul(Integer(-1), Rational(123, 8192), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(7))), Mul(Rational(15, 256), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(5))), Mul(Symbol('\\\\epsilon', real=True, positive=True), Symbol('\\\\sigma', real=True), Symbol('a_0', positive=True)), Mul(Integer(-1), Rational(3, 8), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(3))))",
+  "str": "\\epsilon**3*\\tilde{F}*cos(\\beta_0)/(2*\\omega_0) - 123*\\epsilon**3*\\tilde{\\gamma}**3*a_0**7/(8192*\\omega_0**5) + 15*\\epsilon**2*\\tilde{\\gamma}**2*a_0**5/(256*\\omega_0**3) + \\epsilon*\\sigma*a_0 - 3*\\epsilon*\\tilde{\\gamma}*a_0**3/(8*\\omega_0)"
+ },
+ "ss.sol_forced.sigma": [
+  {
+   "srepr": "Mul(Rational(1, 8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('a_0', positive=True), Integer(-1)), Add(Mul(Integer(-1), Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Pow(Add(Mul(Integer(-1), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(2))), Pow(Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2))), Rational(1, 2))), Mul(Integer(3), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(3)), Add(Mul(Integer(41), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(160), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(1024), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)))))))",
+   "str": "(-4096*\\epsilon**2*\\omega_0**4*sqrt(-\\omega_0**2*\\tilde{c}**2*a_0**2 + \\tilde{F}**2) + 3*\\tilde{\\gamma}*a_0**3*(41*\\epsilon**2*\\tilde{\\gamma}**2*a_0**4 - 160*\\epsilon*\\omega_0**2*\\tilde{\\gamma}*a_0**2 + 1024*\\omega_0**4))/(8192*\\omega_0**5*a_0)"
+  },
+  {
+   "srepr": "Mul(Rational(1, 8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('a_0', positive=True), Integer(-1)), Add(Mul(Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Pow(Add(Mul(Integer(-1), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(2))), Pow(Symbol('\\\\tilde{F}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2))), Rational(1, 2))), Mul(Integer(3), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(3)), Add(Mul(Integer(41), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(160), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(1024), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)))))))",
+   "str": "(4096*\\epsilon**2*\\omega_0**4*sqrt(-\\omega_0**2*\\tilde{c}**2*a_0**2 + \\tilde{F}**2) + 3*\\tilde{\\gamma}*a_0**3*(41*\\epsilon**2*\\tilde{\\gamma}**2*a_0**4 - 160*\\epsilon*\\omega_0**2*\\tilde{\\gamma}*a_0**2 + 1024*\\omega_0**4))/(8192*\\omega_0**5*a_0)"
+  }
+ ],
+ "ss.sol_forced.a2": null,
+ "ss.sol_forced.F": {
+  "srepr": "Mul(Rational(1, 2), Abs(Pow(Add(Mul(Integer(4), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Rational(15129, 4194304), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-8)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(6)), Pow(Symbol('a_0', positive=True), Integer(14))), Mul(Integer(-1), Rational(1845, 65536), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-1)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-6)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(5)), Pow(Symbol('a_0', positive=True), Integer(12))), Mul(Integer(-1), Rational(123, 256), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Symbol('\\\\sigma', real=True), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(8))), Mul(Rational(963, 4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-4)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(4)), Pow(Symbol('a_0', positive=True), Integer(10))), Mul(Rational(15, 8), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\sigma', real=True), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Rational(45, 64), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(8))), Mul(Integer(16), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-4)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\sigma', real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(-1), Integer(12), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-4)), Symbol('\\\\omega_0', real=True, positive=True), Symbol('\\\\sigma', real=True), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Rational(9, 4), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(-4)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(6)))), Rational(1, 2))))",
+  "str": "Abs(sqrt(4*\\omega_0**2*\\tilde{c}**2*a_0**2 + 15129*\\tilde{\\gamma}**6*a_0**14/(4194304*\\omega_0**8) - 1845*\\tilde{\\gamma}**5*a_0**12/(65536*\\epsilon*\\omega_0**6) - 123*\\sigma*\\tilde{\\gamma}**3*a_0**8/(256*\\epsilon**2*\\omega_0**3) + 963*\\tilde{\\gamma}**4*a_0**10/(4096*\\epsilon**2*\\omega_0**4) + 15*\\sigma*\\tilde{\\gamma}**2*a_0**6/(8*\\epsilon**3*\\omega_0) - 45*\\tilde{\\gamma}**3*a_0**8/(64*\\epsilon**3*\\omega_0**2) + 16*\\omega_0**2*\\sigma**2*a_0**2/\\epsilon**4 - 12*\\omega_0*\\sigma*\\tilde{\\gamma}*a_0**4/\\epsilon**4 + 9*\\tilde{\\gamma}**2*a_0**6/(4*\\epsilon**4)))/2"
+ },
+ "ss.sol_bbc.sigma": {
+  "srepr": "Add(Mul(Rational(123, 8192), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Rational(15, 256), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Rational(3, 8), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))",
+  "str": "123*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6/(8192*\\omega_0**5) - 15*\\epsilon*\\tilde{\\gamma}**2*a_0**4/(256*\\omega_0**3) + 3*\\tilde{\\gamma}*a_0**2/(8*\\omega_0)"
+ },
+ "ss.sol_bbc.omega": {
+  "srepr": "Add(Mul(Symbol('\\\\epsilon', real=True, positive=True), Add(Mul(Rational(123, 8192), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Rational(15, 256), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Rational(3, 8), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))), Symbol('\\\\omega_0', real=True, positive=True))",
+  "str": "\\epsilon*(123*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6/(8192*\\omega_0**5) - 15*\\epsilon*\\tilde{\\gamma}**2*a_0**4/(256*\\omega_0**3) + 3*\\tilde{\\gamma}*a_0**2/(8*\\omega_0)) + \\omega_0"
+ },
+ "ss.sol_bbc.x": {
+  "srepr": "Mul(Symbol('a_0', positive=True), sin(Mul(Symbol('\\\\omega', real=True), Symbol('t'))))",
+  "str": "a_0*sin(\\omega*t)"
+ },
+ "ss.sol_bbc.xmax": {
+  "srepr": "Symbol('a_0', positive=True)",
+  "str": "a_0"
+ },
+ "ss.sol_LC.x": [
+  {
+   "srepr": "Add(Mul(Symbol('a_0', positive=True), sin(Symbol('\\\\beta_0', real=True)), sin(Mul(Symbol('\\\\omega', real=True), Symbol('t')))), Mul(Symbol('a_0', positive=True), cos(Symbol('\\\\beta_0', real=True)), cos(Mul(Symbol('\\\\omega', real=True), Symbol('t')))))",
+   "str": "a_0*sin(\\beta_0)*sin(\\omega*t) + a_0*cos(\\beta_0)*cos(\\omega*t)"
+  }
+ ],
+ "ss.sol_forced.stab.Jsol": {
+  "matrix": [
+   [
+    {
+     "srepr": "Mul(Integer(-1), Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False))",
+     "str": "-\\epsilon**3*\\tilde{c}/2"
+    },
+    {
+     "srepr": "Mul(Rational(1, 8192), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Symbol('a_0', positive=True), Add(Mul(Integer(123), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(480), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True)), Mul(Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)))))",
+     "str": "\\epsilon*a_0*(123*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 480*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 8192*\\omega_0**5*\\sigma + 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2)/(8192*\\omega_0**5)"
+    }
+   ],
+   [
+    {
+     "srepr": "Add(Mul(Integer(-1), Rational(861, 8192), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(5))), Mul(Rational(75, 256), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-3)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(3))), Mul(Symbol('\\\\epsilon', real=True, positive=True), Symbol('\\\\sigma', real=True), Pow(Symbol('a_0', positive=True), Integer(-1))), Mul(Integer(-1), Rational(9, 8), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-1)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Symbol('a_0', positive=True)))",
+     "str": "-861*\\epsilon**3*\\tilde{\\gamma}**3*a_0**5/(8192*\\omega_0**5) + 75*\\epsilon**2*\\tilde{\\gamma}**2*a_0**3/(256*\\omega_0**3) + \\epsilon*\\sigma/a_0 - 9*\\epsilon*\\tilde{\\gamma}*a_0/(8*\\omega_0)"
+    },
+    {
+     "srepr": "Mul(Integer(-1), Rational(1, 2), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False))",
+     "str": "-\\epsilon**3*\\tilde{c}/2"
+    }
+   ]
+  ]
+ },
+ "ss.sol_forced.stab.tr_Jsol": {
+  "srepr": "Mul(Integer(-1), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False))",
+  "str": "-\\epsilon**3*\\tilde{c}"
+ },
+ "ss.sol_forced.stab.det_Jsol": {
+  "srepr": "Mul(Rational(1, 67108864), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-10)), Add(Mul(Integer(16777216), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(4)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(10)), Pow(Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False), Integer(2))), Mul(Integer(105903), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(4)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(6)), Pow(Symbol('a_0', positive=True), Integer(12))), Mul(Integer(-1), Integer(708480), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(3)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(5)), Pow(Symbol('a_0', positive=True), Integer(10))), Mul(Integer(-1), Integer(8060928), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(4930560), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(4)), Pow(Symbol('a_0', positive=True), Integer(8))), Mul(Integer(23592960), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(7)), Symbol('\\\\sigma', real=True), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(11796480), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(6)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(67108864), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(10)), Pow(Symbol('\\\\sigma', real=True), Integer(2))), Mul(Integer(-1), Integer(100663296), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(9)), Symbol('\\\\sigma', real=True), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(28311552), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(8)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4)))))",
+  "str": "\\epsilon**2*(16777216*\\epsilon**4*\\omega_0**10*\\tilde{c}**2 + 105903*\\epsilon**4*\\tilde{\\gamma}**6*a_0**12 - 708480*\\epsilon**3*\\omega_0**2*\\tilde{\\gamma}**5*a_0**10 - 8060928*\\epsilon**2*\\omega_0**5*\\sigma*\\tilde{\\gamma}**3*a_0**6 + 4930560*\\epsilon**2*\\omega_0**4*\\tilde{\\gamma}**4*a_0**8 + 23592960*\\epsilon*\\omega_0**7*\\sigma*\\tilde{\\gamma}**2*a_0**4 - 11796480*\\epsilon*\\omega_0**6*\\tilde{\\gamma}**3*a_0**6 + 67108864*\\omega_0**10*\\sigma**2 - 100663296*\\omega_0**9*\\sigma*\\tilde{\\gamma}*a_0**2 + 28311552*\\omega_0**8*\\tilde{\\gamma}**2*a_0**4)/(67108864*\\omega_0**10)"
+ },
+ "ss.sol_forced.stab.eigvals": [
+  {
+   "srepr": "Mul(Rational(1, 8192), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Add(Mul(Integer(-1), Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Mul(Integer(-1), Pow(Mul(Integer(-1), Add(Mul(Integer(123), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(480), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True)), Mul(Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)))), Add(Mul(Integer(861), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(2400), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True)), Mul(Integer(9216), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))), Rational(1, 2)))))",
+   "str": "\\epsilon*(-4096*\\epsilon**2*\\omega_0**5*\\tilde{c} - sqrt(-(123*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 480*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 8192*\\omega_0**5*\\sigma + 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2)*(861*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 2400*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 8192*\\omega_0**5*\\sigma + 9216*\\omega_0**4*\\tilde{\\gamma}*a_0**2)))/(8192*\\omega_0**5)"
+  },
+  {
+   "srepr": "Mul(Rational(1, 8192), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Add(Mul(Integer(-1), Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Pow(Mul(Integer(-1), Add(Mul(Integer(123), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(480), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True)), Mul(Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)))), Add(Mul(Integer(861), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(2400), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\sigma', real=True)), Mul(Integer(9216), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))), Rational(1, 2))))",
+   "str": "\\epsilon*(-4096*\\epsilon**2*\\omega_0**5*\\tilde{c} + sqrt(-(123*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 480*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 8192*\\omega_0**5*\\sigma + 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2)*(861*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 2400*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 8192*\\omega_0**5*\\sigma + 9216*\\omega_0**4*\\tilde{\\gamma}*a_0**2)))/(8192*\\omega_0**5)"
+  }
+ ],
+ "ss.sol_forced.stab.bif_a": [],
+ "ss.sol_forced.stab.bif_sigma": [
+  {
+   "srepr": "Add(Mul(Rational(3, 2048), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)), Add(Mul(Integer(41), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(120), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(512), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4))))), Mul(Integer(-1), Rational(1, 8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Mul(Integer(-1), Add(Mul(Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Mul(Integer(-1), Integer(369), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(960), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)))), Add(Mul(Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Mul(Integer(369), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(960), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))), Rational(1, 2))))",
+   "str": "3*\\tilde{\\gamma}*a_0**2*(41*\\epsilon**2*\\tilde{\\gamma}**2*a_0**4 - 120*\\epsilon*\\omega_0**2*\\tilde{\\gamma}*a_0**2 + 512*\\omega_0**4)/(2048*\\omega_0**5) - sqrt(-(4096*\\epsilon**2*\\omega_0**5*\\tilde{c} - 369*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 + 960*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2)*(4096*\\epsilon**2*\\omega_0**5*\\tilde{c} + 369*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 960*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 + 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2))/(8192*\\omega_0**5)"
+  },
+  {
+   "srepr": "Add(Mul(Rational(3, 2048), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)), Add(Mul(Integer(41), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(120), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))), Mul(Integer(512), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4))))), Mul(Rational(1, 8192), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(-5)), Pow(Mul(Integer(-1), Add(Mul(Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Mul(Integer(-1), Integer(369), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(960), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(-1), Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2)))), Add(Mul(Integer(4096), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(5)), Symbol('\\\\tilde{c}', commutative=True, complex=True, extended_negative=False, extended_nonnegative=True, extended_nonpositive=False, extended_nonzero=True, extended_positive=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, negative=False, nonnegative=True, nonpositive=False, nonzero=True, positive=True, real=True, zero=False)), Mul(Integer(369), Pow(Symbol('\\\\epsilon', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(3)), Pow(Symbol('a_0', positive=True), Integer(6))), Mul(Integer(-1), Integer(960), Symbol('\\\\epsilon', real=True, positive=True), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(2)), Pow(Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Integer(2)), Pow(Symbol('a_0', positive=True), Integer(4))), Mul(Integer(3072), Pow(Symbol('\\\\omega_0', real=True, positive=True), Integer(4)), Symbol('\\\\tilde{\\\\gamma}', commutative=True, complex=True, extended_real=True, finite=True, hermitian=True, imaginary=False, infinite=False, real=True), Pow(Symbol('a_0', positive=True), Integer(2))))), Rational(1, 2))))",
+   "str": "3*\\tilde{\\gamma}*a_0**2*(41*\\epsilon**2*\\tilde{\\gamma}**2*a_0**4 - 120*\\epsilon*\\omega_0**2*\\tilde{\\gamma}*a_0**2 + 512*\\omega_0**4)/(2048*\\omega_0**5) + sqrt(-(4096*\\epsilon**2*\\omega_0**5*\\tilde{c} - 369*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 + 960*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 - 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2)*(4096*\\epsilon**2*\\omega_0**5*\\tilde{c} + 369*\\epsilon**2*\\tilde{\\gamma}**3*a_0**6 - 960*\\epsilon*\\omega_0**2*\\tilde{\\gamma}**2*a_0**4 + 3072*\\omega_0**4*\\tilde{\\gamma}*a_0**2))/(8192*\\omega_0**5)"
+  }
+ ],
+ "BBC.omega": {
+  "array": [
+   1.0,
+   1.0001818978555246,
+   1.0007452708060145,
+   1.0016627819026829,
+   1.0029783114311184,
+   1.004672766984578,
+   1.0066908489743491,
+   1.0091290954929493,
+   1.0119404920039605,
+   1.0150423854451305,
+   1.018583221545653,
+   1.022391325051111,
+   1.026649008008548,
+   1.031263921032556,
+   1.0361096461706651,
+   1.0414183437157079,
+   1.0470714880038479,
+   1.0529177486656776,
+   1.0592374906956856,
+   1.0657249559346396,
+   1.0726914975085557,
+   1.0799774699184033,
+   1.0873929069888395,
+   1.0952941839825479,
+   1.103498668
+  ]
+ },
+ "BBC.xmax": {
+  "array": [
+   1e-10,
+   0.049249249345145144,
+   0.09969969979139139,
+   0.14894894903653655,
+   0.1993993994827828,
+   0.24984984992902903,
+   0.29909909917417415,
+   0.34954954962042045,
+   0.4000000000666667,
+   0.4492492493118118,
+   0.49969969975805806,
+   0.5489489490032032,
+   0.5993993994494494,
+   0.6498498498956957,
+   0.6990990991408409,
+   0.7495495495870871,
+   0.8000000000333334,
+   0.8492492492784784,
+   0.8996996997247247,
+   0.9489489489698699,
+   0.9993993994161161,
+   1.0498498498623623,
+   1.0990990991075076,
+   1.1495495495537538,
+   1.2
+  ]
+ },
+ "FRC.omega": [
+  {
+   "array": [
+    -49999999.0,
+    0.8987807056817795,
+    0.9508445401758572,
+    0.9684686944850175,
+    0.9784065648512242,
+    0.9852954371004364,
+    0.9907392453601283,
+    0.9957273062442574,
+    1.000484052768844,
+    1.0050990581437458,
+    1.0099160288975237,
+    1.0147780863239602,
+    1.0199719067378454,
+    1.02541593467779,
+    1.0309957446482243,
+    1.0370027034116602,
+    1.0433214880042818,
+    1.0498091668654963,
+    1.0568116290815734,
+    1.0640629608664969,
+    1.0725181276583655,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  {
+   "array": [
+    50000001.0,
+    1.1015830900292696,
+    1.0506460014361716,
+    1.034856869320348,
+    1.0275500580110126,
+    1.0240500968687196,
+    1.0226424525885702,
+    1.0225308847416414,
+    1.023396931239077,
+    1.024985712746515,
+    1.0272504141937822,
+    1.0300045637782616,
+    1.0333261092792505,
+    1.0371119073873223,
+    1.041223547693106,
+    1.0458339840197555,
+    1.050821488003414,
+    1.056026330465859,
+    1.0616633523097978,
+    1.0673869510027827,
+    1.0728648673587462,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ]
+  }
+ ],
+ "FRC.phase": [
+  {
+   "array": [
+    9.999999999999999e-11,
+    0.04926918002170479,
+    0.09986561266875868,
+    0.14950527965413443,
+    0.2007449737610691,
+    0.2525251839194417,
+    0.3037483934019963,
+    0.3570902815659043,
+    0.4115168461402238,
+    0.4659248375618993,
+    0.5232520534437446,
+    0.581106263072124,
+    0.6427505692757102,
+    0.7073868703857795,
+    0.7741367617334111,
+    0.8473813246552483,
+    0.9272952180571551,
+    1.0145617661262463,
+    1.1190810681653578,
+    1.249886895697647,
+    1.5361362427300238,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  {
+   "array": [
+    3.141592653489793,
+    3.0923234735680887,
+    3.041727040921035,
+    2.9920873739356586,
+    2.9408476798287233,
+    2.8890674696703513,
+    2.8378442601877985,
+    2.784502372023886,
+    2.730075807449564,
+    2.6756678160278913,
+    2.6183406001460465,
+    2.560486390517672,
+    2.4988420843140853,
+    2.434205783204014,
+    2.3674558918563813,
+    2.294211328934529,
+    2.2142974355326315,
+    2.1270308874635524,
+    2.022511585424422,
+    1.8917057578921466,
+    1.6054564108597622,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+   ]
+  }
+ ],
+ "FRC.omega_bif": [
+  {
+   "array": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    1.008945069839215,
+    1.0106268816889987,
+    1.0130437737235056,
+    1.0159033616434558,
+    1.0192740033879144,
+    1.0229621098150783,
+    1.0271275993180666,
+    1.0316716159766002,
+    1.036462740530877,
+    1.0417264753075959,
+    1.04734299865998,
+    1.053159678968094,
+    1.0594540498739051,
+    1.065920567933598,
+    1.072868792173154,
+    1.0801390288712593,
+    1.0875411481972623,
+    1.0954305165223965,
+    1.1036245579677768
+   ]
+  },
+  {
+   "array": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    1.0177811553368037,
+    1.0258203963381185,
+    1.0346001622922583,
+    1.0440791927908217,
+    1.0547740975509552,
+    1.0661906721574193,
+    1.0788856439498427,
+    1.0925842792200116,
+    1.10691224971551,
+    1.1225525106046765,
+    1.139148905355123,
+    1.1562532951032582,
+    1.1746793768607267,
+    1.1935289768185724,
+    1.2136996889095757,
+    1.2347197454659211,
+    1.256036972063322,
+    1.2786693343883346,
+    1.302084786032223
+   ]
+  }
+ ],
+ "ARC.F": {
+  "array": [
+   1.00498756211209e-11,
+   0.004931660877075354,
+   0.009871837853034741,
+   0.014476387064187864,
+   0.018857909523803076,
+   0.022787391451525505,
+   0.026079538137999212,
+   0.028785831660941587,
+   0.03070922883451708,
+   0.031729019017456145,
+   0.03179306058475436,
+   0.030804576000282562,
+   0.028627677439622263,
+   0.02520347467632899,
+   0.020641399239722982,
+   0.014889067390519968,
+   0.009271193409527975,
+   0.009832715819626584,
+   0.01890065303373881,
+   0.03131670932815792,
+   0.04644376042265266,
+   0.06381321101472573,
+   0.08292859643239459,
+   0.10476838703366165,
+   0.12895634560571073
+  ]
+ },
+ "ARC.phase": {
+  "array": [
+   3.0419240010986313,
+   3.0415625052554875,
+   3.0404261128361343,
+   3.0385192709719657,
+   3.035656815468133,
+   3.031727869350476,
+   3.026652468408143,
+   3.019861118271672,
+   3.0109674921394314,
+   2.9995258557567515,
+   2.983765672438103,
+   2.9624320228864547,
+   2.9306542598878154,
+   2.880805290043063,
+   2.7960706846503744,
+   2.614037077813567,
+   2.100636545913202,
+   1.0425604346556474,
+   0.4961179779976095,
+   0.30785671400291836,
+   0.2168811184453875,
+   0.1652705506923269,
+   0.1329267090554584,
+   0.10994430319522237,
+   0.0931895685190337
+  ]
+ }
+}

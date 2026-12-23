@@ -3,3 +3,4 @@ tomli-w>=1.0.0
 build>=1.0.0
 twine>=4.0.0
 pylint>=3.3.8
+pytest>=7.0
