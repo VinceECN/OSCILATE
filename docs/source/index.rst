@@ -24,6 +24,7 @@ Welcome to the documentation for **OSCILATE**, a Python project for solving syst
    examples
    sympy_basics
    citation
+   changelog
    references
    logo
    license

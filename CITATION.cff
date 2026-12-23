@@ -1,0 +1,22 @@
+# Citation metadata, read by GitHub ("Cite this repository") and by Zenodo.
+# Update version and date-released at each release, with CITATION.bib and CITATION.txt.
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OSCILATE: A Python implementation of the Method of Multiple Scales using SymPy for symbolic computation"
+type: software
+authors:
+  - family-names: "Mahé"
+    given-names: "Vincent"
+    email: "vincent.mahe@ec-nantes.fr"
+version: "1.0.7"
+date-released: "2026-09-14"
+license: Apache-2.0
+repository-code: "https://github.com/VinceECN/OSCILATE"
+url: "https://vinceecn.github.io/OSCILATE/"
+keywords:
+  - method of multiple scales
+  - perturbation methods
+  - nonlinear oscillations
+  - nonlinear vibrations
+  - symbolic computation
+  - sympy

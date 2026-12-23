@@ -1,6 +1,6 @@
 [build-system]
 requires = [
-    "setuptools>=61.0.0",
+    "setuptools>=77.0.0",
     "wheel",
 ]
 build-backend = "setuptools.build_meta"
@@ -14,27 +14,46 @@ authors = [
     { name = "Vincent Mahé", email = "vincent.mahe@ec-nantes.fr" },
 ]
 license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE.txt"]
+keywords = [
+    "method of multiple scales", "perturbation methods", "nonlinear oscillations", "nonlinear vibrations",
+    "symbolic computation", "sympy",
+]
 classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
+# Python 3.10: oldest version still maintained (3.9 reached its end of life in 2025-10)
+requires-python = ">=3.10"
+# matplotlib is required (not an extra): oscilate.MMS imports the visualisation module.
+# ipykernel displays the results in LaTeX (Jupyter, VSCode Interactive Window); it installs ipython.
 dependencies = [
     "sympy>=1.12",
     "numpy>=1.24",
     "matplotlib>=3.7",
-    "ipython>=8.0",
     "ipykernel>=6.0",
 ]
-requires-python = ">=3.8"
 
 [project.urls]
 Homepage = "https://github.com/VinceECN/OSCILATE"
 Repository = "https://github.com/VinceECN/OSCILATE"
 Documentation = "https://vinceecn.github.io/OSCILATE/"
+Changelog = "https://github.com/VinceECN/OSCILATE/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+# Only the package and its subpackages are installed (not dev/, docs/, examples/ or tests/)
+include = ["oscilate*"]
 
 [tool.pytest.ini_options]
 # Tests of the source tree: python -m pytest (from the root of the repository). The tests are grouped by

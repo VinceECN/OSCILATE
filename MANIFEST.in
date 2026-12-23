@@ -1,5 +1,13 @@
 include CITATION.txt
 include CITATION.bib
+include CITATION.cff
 include NOTICE.txt
+include AUTHORS.txt
+include CHANGELOG.md
 include README.md
 include requirements.txt
+graft tests
+prune dev
+prune docs
+exclude CLAUDE.md
+global-exclude __pycache__ *.py[cod]

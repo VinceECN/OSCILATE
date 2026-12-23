@@ -56,7 +56,6 @@ It is organised as follows:
    oscilate
    │   sympy_functions.py
    │   __init__.py
-   │   __version__.py
    │
    └───MMS
            dyn_sys.py

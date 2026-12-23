@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- Tests (pytest, in `tests/`): function-level tests of each module, and regression tests of the systems of
+  the examples against stored reference results (`tests/MMS/references/`). Slow tests run with
+  `python -m pytest --runslow`.
+- `CITATION.cff` (citation metadata for GitHub and Zenodo).
+- The changelog in the documentation.
+
+### Changed
+- Packaging: `pyproject.toml` only. The version is written in `pyproject.toml` only; `oscilate.__version__`
+  is read from the metadata of the installed package.
+- Python 3.10 or later is required.
+- `ipython` is no longer listed as a dependency (it is installed with `ipykernel`).
+- `requirements.txt` is saved in UTF-8 (it was UTF-16).
+
+### Removed
+- `setup.cfg`, `update_version.py` and `oscilate/__version__.py`.
+
 ## [1.0.4] - 2025-10-11
 ### Added
 - Links in the README
@@ -12,7 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Make The install guide separate from readme
 - Reduce the readme size and point to the doc
 
-## [1.0.5] - 2026-13-03
+## [1.0.5] - 2026-03-13
 ### Added in the documentation
 - Figures to illustrate the oscillators
 - Minor corrections in the equations and text

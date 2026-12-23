@@ -1,13 +1,21 @@
 # Configuration file for the Sphinx documentation builder.
 import os
+import re
 import sys
-sys.path.insert(0, os.path.abspath('../../'))
+
+# Root of the repository, so that oscilate can be imported without being installed
+REPOSITORY_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+sys.path.insert(0, REPOSITORY_ROOT)
 
 # Project information
 project = 'OSCILATE'
 copyright = '2025, Vincent MAHE'
 author = 'Vincent MAHE'
-release = '0.0.0'
+
+# Version read from pyproject.toml (written in one place only)
+with open(os.path.join(REPOSITORY_ROOT, "pyproject.toml"), encoding="utf-8") as pyproject:
+    release = re.search(r'^version = "([^"]+)"', pyproject.read(), flags=re.MULTILINE).group(1)
+version = release
 
 # General configuration
 extensions = [
