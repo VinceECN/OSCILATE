@@ -21,7 +21,7 @@ Install from a GitHub release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 To install from a GitHub release tagged as version `vX.Y.Z`, run::
 
-    pip install https://github.com/vinceECN/OSCILATE/archive/refs/tags/vX.Y.Z.tar.gz
+    pip install https://github.com/VinceECN/oscilate/archive/refs/tags/vX.Y.Z.tar.gz
 
 
 
@@ -29,8 +29,8 @@ Install from the repository (latest version)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 To install the latest version directly from the GitHub repository, run::
 
-    git clone https://github.com/vinceECN/OSCILATE.git
-    cd OSCILATE
+    git clone https://github.com/VinceECN/oscilate.git
+    cd oscilate
     pip install .
 
 

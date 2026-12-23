@@ -46,10 +46,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/VinceECN/OSCILATE"
-Repository = "https://github.com/VinceECN/OSCILATE"
-Documentation = "https://vinceecn.github.io/OSCILATE/"
-Changelog = "https://github.com/VinceECN/OSCILATE/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/VinceECN/oscilate"
+Repository = "https://github.com/VinceECN/oscilate"
+Documentation = "https://vinceecn.github.io/oscilate/"
+Changelog = "https://github.com/VinceECN/oscilate/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 # Only the package and its subpackages are installed (not dev/, docs/, examples/ or tests/)

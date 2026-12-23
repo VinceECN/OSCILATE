@@ -8,7 +8,7 @@ REPOSITORY_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", 
 sys.path.insert(0, REPOSITORY_ROOT)
 
 # Project information
-project = 'OSCILATE'
+project = 'oscilate'
 copyright = '2025, Vincent MAHE'
 author = 'Vincent MAHE'
 

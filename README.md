@@ -1,8 +1,8 @@
 # Presentation
 
-The **OSCILATE** (Oscillators' nonlinear analysis through Symbolic ImplementATion of the mEthod of multiple scales) project allows the application of the **Method of Multiple Scales** (MMS) to a nonlinear equation or systems of $N$ coupled nonlinear equations. 
+The **oscilate** (Oscillators' nonlinear analysis through Symbolic ImplementATion of the mEthod of multiple scales) project allows the application of the **Method of Multiple Scales** (MMS) to a nonlinear equation or systems of $N$ coupled nonlinear equations. 
 
-A full [Documentation](https://vinceECN.github.io/OSCILATE/) is available.
+A full [Documentation](https://vinceecn.github.io/oscilate/) is available.
 
 # Nonlinear systems considered
 
@@ -42,7 +42,7 @@ Detuning can also be introduced during this step.
 
 # Overview
 
-The package associated to the **OSCILATE** project is called ``oscilate``. The package organisation is depicted below
+The organisation of the ``oscilate`` package is depicted below
 
 ```
 oscilate
@@ -82,10 +82,10 @@ The `MMS` module contains 5 main classes:
 - `Multiple_scales_complex` : a sub-class of `Multiple_scales_system` to treat the system's equations in complex form (alternative approach)  
 - `Steady_state` : the MMS results evaluated at steady state and (if computed) the system's response and its stability. 
 
-These classes are described in details in the [documentation](https://vinceECN.github.io/OSCILATE/). A visual description of their interconnection with other classes is provided in the Main module architecture section.
+These classes are described in details in the [documentation](https://vinceecn.github.io/oscilate/). A visual description of their interconnection with other classes is provided in the Main module architecture section.
 
 ## Examples
-Application examples are proposed in the [documentation](https://vinceECN.github.io/OSCILATE/). They include several examples on one and multi-degrees-of-freedom systems:
+Application examples are proposed in the [documentation](https://vinceecn.github.io/oscilate/). They include several examples on one and multi-degrees-of-freedom systems:
 - Computation of forced responses with respect to the excitation frequency and amplitude
 - Stability analysis of forced responses, possibly using a cartesian transform
 - Computation of the backbone curve
@@ -115,15 +115,15 @@ In addition, symbolic results can be evaluated for given numerical parameters an
 
 # Documentation
 
-A full [Documentation](https://vinceECN.github.io/OSCILATE/) is available
+A full [Documentation](https://vinceecn.github.io/oscilate/) is available
 
 # Citation
-Please cite this package when using it, see the Citation section of the [Documentation](https://vinceECN.github.io/OSCILATE/) for details.
+Please cite this package when using it, see the Citation section of the [Documentation](https://vinceecn.github.io/oscilate/) for details.
 A regular entry and a LaTeX/BibTeX users entry are given.  
 
 # Installation guide
 
-To install the ``oscilate`` package, refer to the Installation guide section of the [Documentation](https://vinceECN.github.io/OSCILATE/).
+To install the ``oscilate`` package, refer to the Installation guide section of the [Documentation](https://vinceecn.github.io/oscilate/).
 
 # Disclaimer
 This code is provided as-is and has been tested on a limited number of nonlinear systems. 

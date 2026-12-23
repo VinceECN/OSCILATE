@@ -5,12 +5,12 @@
 
 |
 
-OSCILATE documentation
+oscilate documentation
 ======================
 
-Welcome to the documentation for **OSCILATE**, a Python project for solving systems of coupled nonlinear second-order ODEs.
+Welcome to the documentation for **oscilate**, a Python project for solving systems of coupled nonlinear second-order ODEs.
 
-**OSCILATE**: Oscillators' nonlinear analysis through SymboliC ImpLementATion of the mEthod of multiple scales
+**oscilate**: Oscillators' nonlinear analysis through SymboliC ImpLementATion of the mEthod of multiple scales
 
 .. toctree::
    :maxdepth: 4

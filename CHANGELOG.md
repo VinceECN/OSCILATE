@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The changelog in the documentation.
 
 ### Changed
+- The project is called oscilate (no capital letters), like the package: new URLs of the repository
+  (https://github.com/VinceECN/oscilate) and of the documentation (https://vinceecn.github.io/oscilate/).
 - Packaging: `pyproject.toml` only. The version is written in `pyproject.toml` only; `oscilate.__version__`
   is read from the metadata of the installed package.
 - Python 3.10 or later is required.

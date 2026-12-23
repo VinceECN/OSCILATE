@@ -1,6 +1,6 @@
 Citation
 ========
-If you use OSCILATE, please cite it as follows:
+If you use oscilate, please cite it as follows:
 
 .. literalinclude:: ../../CITATION.txt
     :language: text
