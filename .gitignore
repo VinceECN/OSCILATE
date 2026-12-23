@@ -1,18 +1,28 @@
-venv_mms/
-dev_tests/
-dev/
-logo/
+## Python caches
+__pycache__/
+*.py[cod]
+
+## Build and distribution outputs (python -m build, Sphinx)
+build/
+dist/
+*.egg-info/
+docs/build/
+
+## Environments and editor settings
+.venv*/
+venv*/
 .vscode/
 .env
-docs/build/
-oscilate/__pycache__/
-__pycache__/
-dist/
-oscilate.egg-info/
-update_version.py
-Ameliorations.docx
-~$*
-sync.ffs_db
-# Local editor and assistant files
 *.code-workspace
+
+## Test caches
+.pytest_cache/
+
+## Development material (plan, notes, demos, logo sources): private, the repository is public
+dev/
+
+## Office lock files
+~$*
+
+## Notes for the AI assistant (local only)
 CLAUDE.md

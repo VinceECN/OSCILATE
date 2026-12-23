@@ -1,0 +1,3 @@
+# Line endings: the text files are written with CRLF (Windows) and stored as they are, without conversion
+# by git (whatever the core.autocrlf setting of the clone)
+* -text
