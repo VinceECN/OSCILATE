@@ -306,7 +306,7 @@ def test_orders_polar(duffing, orders_polar, expected):
 
 
 @pytest.mark.xfail(strict=True, reason="orders_polar=True is read as the order 1; it should mean 'all' "
-                                       "(dev/todo.md, item 5.1)")
+                                       "(dev/todo.md, item 4.1)")
 def test_orders_polar_true_means_all(duffing):
     """
     orders_polar=True rewrites all the orders, as "all".
@@ -316,7 +316,7 @@ def test_orders_polar_true_means_all(duffing):
     assert mms.sol.orders_polar == [0, 1]
 
 
-@pytest.mark.xfail(strict=True, reason="sol_x_polar appends an extra empty list to xO_polar (dev/todo.md, 5.4)")
+@pytest.mark.xfail(strict=True, reason="sol_x_polar appends an extra empty list to xO_polar (dev/todo.md, 4.4)")
 @pytest.mark.parametrize("form", FORMS)
 def test_polar_solutions_one_list_per_oscillator(duffing, form):
     """

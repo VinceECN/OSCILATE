@@ -200,7 +200,7 @@ def test_linear_forced_response(linear):
 
 
 @pytest.mark.xfail(strict=True, reason="solve_a only solves equations with a^4 terms; the linear equation in a^2 "
-                                       "of the linear oscillator is not solved (dev/todo.md, 5.5)")
+                                       "of the linear oscillator is not solved (dev/todo.md, 4.5)")
 def test_linear_amplitude(linear):
     """
     Linear oscillator: a^2 = F^2 / (omega0^2 (c^2 + 4 sigma^2)).
@@ -310,7 +310,7 @@ def test_no_trace_curve_for_a_constant_trace(duffing_stability):
 
 
 @pytest.mark.xfail(strict=True, raises=UnboundLocalError,
-                   reason="trace_curves adds to tr_sig and tr_a before defining them (dev/todo.md, 5.6)")
+                   reason="trace_curves adds to tr_sig and tr_a before defining them (dev/todo.md, 4.6)")
 def test_trace_curves_of_a_trace_depending_on_sigma(duffing, duffing_stability):
     """
     A trace eps (sigma - c) vanishes on the trace curve sigma = c.
