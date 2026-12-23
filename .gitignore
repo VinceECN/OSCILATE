@@ -13,3 +13,6 @@ update_version.py
 Ameliorations.docx
 ~$*
 sync.ffs_db
+# Local editor and assistant files
+*.code-workspace
+CLAUDE.md
